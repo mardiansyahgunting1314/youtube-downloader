@@ -18,7 +18,7 @@ def download_youtube_video(url):
         print(f"\nError {e}")
 
 # youtube link
-url_video = 'https://youtu.be/hyGqAmfl0n8?si=iUumy4VDofmsZ2_Z' 
+url_video = 'https://youtu.be/FBCkraYbyck' 
 
 if __name__ == "__main__":
     download_youtube_video(url_video)
